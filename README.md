@@ -26,12 +26,12 @@ YouTube Shorts oynatma listesi: <https://www.youtube.com/playlist?list=PL0ncE8cD
 ## Kategoriler
 
 - [🤖 Claude Code, AI ajanları & skill'ler](#-claude-code-ai-ajanları--skilller) (28)
-- [🧰 İşe özel AI skill'leri](#-işe-özel-ai-skillleri) (12)
-- [🧠 AI modelleri & local AI](#-ai-modelleri--local-ai) (19)
+- [🧰 İşe özel AI skill'leri](#-işe-özel-ai-skillleri) (13)
+- [🧠 AI modelleri & local AI](#-ai-modelleri--local-ai) (20)
 - [💸 Açık kaynak alternatifler & self-hosted uygulamalar](#-açık-kaynak-alternatifler--self-hosted-uygulamalar) (24)
 - [🎬 Video, ses & tasarım araçları](#-video-ses--tasarım-araçları) (17)
 - [🎨 UI bileşenleri & web animasyonu](#-ui-bileşenleri--web-animasyonu) (14)
-- [📊 Grafik, 3D & oyun](#-grafik-3d--oyun) (13)
+- [📊 Grafik, 3D & oyun](#-grafik-3d--oyun) (14)
 - [🛠️ Backend, DevOps, test & izleme](#-backend-devops-test--izleme) (16)
 - [📚 Öğrenme & kaynak listeleri](#-öğrenme--kaynak-listeleri) (7)
 - [🧩 Diğer](#-diğer) (4)
@@ -79,6 +79,7 @@ _Belirli bir işi yapan ajan skill'leri: pazarlama, hukuk, akademik araştırma,
 
 | # | Repo | Kısaca ne işe yarıyor? | GitHub | Short | İnceleme |
 |---|---|---|---|---|---|
+| 156 | `VoltAgent/awesome-design-md` | AI'la yaptığın siteler artık profesyonel görünsün: 130+ ünlü markanın (Apple, Stripe, Notion, Airbnb...) tasarım dilini anlatan hazır DESIGN.md dosyaları; renk, yazı tipi, buton, boşluk kuralları ve yapılmaması gerekenler, dosyayı projeye kopyala ve AI ajanına kullanmasını söyle, her AI kodlama ajanı ve Google Stitch ile çalışır, MIT lisanslı | [Repo](https://github.com/VoltAgent/awesome-design-md) | [İzle](https://www.youtube.com/shorts/Pm1wpA8SmnU) |  |
 | 148 | `mjmirza/app-store-compliance` | Uygulaman App Store'dan reddedilmesin: App Store ve Google Play reddetmelerini göndermeden önce yakalayan kontrol listesi ve agent skill'i; 117 reddetme sebebi ve çözümü, privacy manifest ve Data safety kontrolü, riskin dosyasını ve satırını gösteren tarama, 95 yasal son tarih takibi, Claude Code, Codex, Cursor dahil 13 araca hook ve skill, OpenRoots ORA 2.3 lisanslı | [Repo](https://github.com/mjmirza/app-store-compliance) | [İzle](https://www.youtube.com/shorts/asOZHgqqGqw) |  |
 | 142 | `nutlope/hallmark` | Claude Code'un yaptığı siteler hep aynı görünmesin: Claude Code, Codex, Cursor ve OpenCode için tasarım skill'i; 50 hazır tema (renk, yazı tipi, doku), sayfayı isteğe göre baştan kuran düzen, sadece prompttan custom tasarım, gerçek tarayıcıda 8 genişlikte test ve alt ajanla inceleme, içeriği koruyarak redesign, MIT lisanslı | [Repo](https://github.com/nutlope/hallmark) | [İzle](https://www.youtube.com/shorts/u5Ba8d8jR5k) |  |
 | 124 | `Kronop/vibe-aso` | iOS uygulamanın App Store optimizasyonunu baştan sona yapan Claude Code skill'i: anahtar kelime araştırması, 50 dile kadar mağaza metni, çevrilmiş ekran görüntüleri, ülkeye göre fiyatlandırma ve uygulama içi metin çevirisi | [Repo](https://github.com/Kronop/vibe-aso) | [İzle](https://www.youtube.com/shorts/u1z2feSfXB8) |  |
@@ -100,6 +101,7 @@ _Kendi bilgisayarında çalışan modeller, ses (TTS, ses klonlama) ve görünt�
 
 | # | Repo | Kısaca ne işe yarıyor? | GitHub | Short | İnceleme |
 |---|---|---|---|---|---|
+| 158 | `ACE-Music/ACE-Music-V1-Flash` | Kendi bilgisayarında yazıdan 10 dakikaya kadar sözlü ya da enstrümantal müzik üret, Türkçe dahil 30 dilde şarkı yap ve beğenmediğin yerden sonrasını yeniden üret | [Repo](https://github.com/ACE-Music/ACE-Music-V1-Flash) |  |  |
 | 147 | `upscayl/upscayl` | Fotoğraf netleştirmek için siteye para verme, Upscayl kullan: ücretsiz ve açık kaynak AI fotoğraf büyütme uygulaması; yapay zekâ ile 16 kata kadar büyütme, tek seferde bütün klasör (Batch Upscayl), her şey bilgisayarında çalışır, fotoğraf hiçbir yere yüklenmez, farklı AI modelleri ve ek model desteği, Mac, Windows ve Linux, Vulkan destekli ekran kartı gerekir, AGPL-3.0 lisanslı | [Repo](https://github.com/upscayl/upscayl) | [İzle](https://www.youtube.com/shorts/8D8RuBRadn8) |  |
 | 139 | `anomalyco/hex` | Konuş, yazsın, yapıştırsın: Mac, Windows ve Linux için yerel sesle yazma uygulaması; tuşa basılı tut, konuş, metin bulunduğun uygulamaya yapışsın; tamamen cihazda çalışır, dikte geçmişi ve kendi kelime listesi, MIT lisanslı | [Repo](https://github.com/anomalyco/hex) | [İzle](https://www.youtube.com/shorts/ES3GtgVVgJM) |  |
 | 136 | `debpalash/VoiceStudio` | ElevenLabs'a para verme, sesini kendi bilgisayarında klonla: 3 saniyelik kayıttan ses klonlama, yazıyla ses tasarımı, zamanlamayı koruyan video dublajı, sesli kitap, 646 dil; tamamen local, açık kaynak (AGPL-3.0) | [Repo](https://github.com/debpalash/VoiceStudio) | [İzle](https://www.youtube.com/shorts/BOj-Oe3fqOY) |  |
@@ -210,6 +212,7 @@ _Veri görselleştirme, 3D, 2D çizim, oyun motorları ve bu alanlardaki ajan sk
 
 | # | Repo | Kısaca ne işe yarıyor? | GitHub | Short | İnceleme |
 |---|---|---|---|---|---|
+| 157 | `arjun988/blender-skills` | Blender'ı öğrenmeden 3D model yap: Claude Code, Cursor, Codex ve Kiro için 95 uzman Blender skill'i; yazıyla modeli Blender'da kendisi kuruyor (BlenderMCP), fotoğraftan referansla model eşleştirme, Unity, Unreal ve Godot'ya dışa aktarma, MIT lisanslı | [Repo](https://github.com/arjun988/blender-skills) | [İzle](https://www.youtube.com/shorts/-poSfIBGtLY) |  |
 | 150 | `earthtojake/text-to-cad` | CAD programı açmadan 3D parça tasarla: Claude Code, Codex, Cursor dahil 20'den fazla ajana plugin; yazıyla parça ve montaj, STEP, STL, 3MF, GLB çıktısı, canlı 3D görüntüleyici, basılabilir/işlenebilir mi kontrolü, yük altında dayanıklılık testi, ölçülü teknik çizim (PDF), MIT lisanslı | [Repo](https://github.com/earthtojake/text-to-cad) | [İzle](https://www.youtube.com/shorts/enPLqVAC0L8) |  |
 | 144 | `Jakeschincariol/console-skill` | PS2 oyunun artık bilgisayarda gerçek bir program: sahip olduğun PS2 oyunlarını PC'ye taşıyan 11 Claude skill'i; emülatör değil, oyun kodunu C++'a çevirip yerel programa derliyor, grafik, ses, kontrolcü ve kayıt araçları, düz yazıyla mod ekleme (orijinal dosyalara dokunmadan), Windows, Mac, Linux, Steam Deck ve Android için paketleme, ISO/BIOS indirme yok, deneysel, MIT lisanslı | [Repo](https://github.com/Jakeschincariol/console-skill) | [İzle](https://www.youtube.com/shorts/cDLbOmV-4bc) |  |
 | 138 | `elvarofficial/teardown` | Makineyi anlatma, Claude söküp göstersin: her makineyi sökülebilir bir 3D simülatöre çeviriyor; gerçek sayıları gösteren paneller, butonla açılan parçalar, kesit ve kamera görünümleri, kendi kendine tur, 60 FPS video ve otomatik ses; tek offline HTML dosyası | [Repo](https://github.com/elvarofficial/teardown) | [İzle](https://www.youtube.com/shorts/AHvLU6Ct6G0) |  |
@@ -283,7 +286,7 @@ _Terminal, Linux, programlama dili ve donanım_
 ## Tüm liste (numaraya göre)
 
 <details>
-<summary>154 reponun tamamını numara sırasıyla göster</summary>
+<summary>157 reponun tamamını numara sırasıyla göster</summary>
 
 | # | Repo | Kısaca ne işe yarıyor? | GitHub | Short | İnceleme |
 |---|---|---|---|---|---|
@@ -441,5 +444,8 @@ _Terminal, Linux, programlama dili ve donanım_
 | 153 | `n8n-io/nod` | ChatGPT Dots ve Grok Bot'a ücretsiz alternatif: n8n ekibinin açık kaynak kişisel asistanı; kendi bilgisayarı ve tarayıcısı var, Gmail, takvim, Slack ve Notion'u okur, görüşme öncesi not hazırlar, faturaları takip eder, sen onaylamadan hiçbir şey göndermez, şifreleri yapay zekâ görmez, istediğin modelle çalışır, Telegram ve WhatsApp'tan yazılır, Mac uygulaması, Apache 2.0 lisanslı | [Repo](https://github.com/n8n-io/nod) | [İzle](https://www.youtube.com/shorts/SRDelcYmSjo) |  |
 | 154 | `mromidev/claude-animated-shorts` | Video aracına kredi harcamadan animasyonlu short yap: ücretsiz Claude skill'i; 3D dünyada 2D karakterli 55-70 sn dikey hikâye short'ları, 20 short'tan çıkarılmış senaryo ve stil formülü, Claude senaryoyu yazıp sahneleri ve kamerayı kuruyor, müzik ve ses efektleri kodla üretiliyor, ajanlar kareleri referansla karşılaştırıyor, three.js + Remotion ile kendi bilgisayarında render, varsayılan İngilizce, MIT lisanslı | [Repo](https://github.com/mromidev/claude-animated-shorts) | [İzle](https://www.youtube.com/shorts/r3kmp40t7Vk) |  |
 | 155 | `localsend/localsend` | Telefondan bilgisayara internetsiz dosya at: açık kaynak AirDrop alternatifi; Android, iOS, macOS, Windows ve Linux, aynı Wi-Fi ağında internetsiz aktarım, hesap yok, reklam ve takip yok, uçtan uca şifreli, her dosya türü, Apache 2.0 lisanslı | [Repo](https://github.com/localsend/localsend) | [İzle](https://www.youtube.com/shorts/VkJSG2ZkPzk) |  |
+| 156 | `VoltAgent/awesome-design-md` | AI'la yaptığın siteler artık profesyonel görünsün: 130+ ünlü markanın (Apple, Stripe, Notion, Airbnb...) tasarım dilini anlatan hazır DESIGN.md dosyaları; renk, yazı tipi, buton, boşluk kuralları ve yapılmaması gerekenler, dosyayı projeye kopyala ve AI ajanına kullanmasını söyle, her AI kodlama ajanı ve Google Stitch ile çalışır, MIT lisanslı | [Repo](https://github.com/VoltAgent/awesome-design-md) | [İzle](https://www.youtube.com/shorts/Pm1wpA8SmnU) |  |
+| 157 | `arjun988/blender-skills` | Blender'ı öğrenmeden 3D model yap: Claude Code, Cursor, Codex ve Kiro için 95 uzman Blender skill'i; yazıyla modeli Blender'da kendisi kuruyor (BlenderMCP), fotoğraftan referansla model eşleştirme, Unity, Unreal ve Godot'ya dışa aktarma, MIT lisanslı | [Repo](https://github.com/arjun988/blender-skills) | [İzle](https://www.youtube.com/shorts/-poSfIBGtLY) |  |
+| 158 | `ACE-Music/ACE-Music-V1-Flash` | Kendi bilgisayarında yazıdan 10 dakikaya kadar sözlü ya da enstrümantal müzik üret, Türkçe dahil 30 dilde şarkı yap ve beğenmediğin yerden sonrasını yeniden üret | [Repo](https://github.com/ACE-Music/ACE-Music-V1-Flash) |  |  |
 
 </details>
