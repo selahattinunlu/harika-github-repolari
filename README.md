@@ -28,7 +28,7 @@ YouTube Shorts oynatma listesi: <https://www.youtube.com/playlist?list=PL0ncE8cD
 - [🤖 Claude Code, AI ajanları & skill'ler](#-claude-code-ai-ajanları--skilller) (28)
 - [🧰 İşe özel AI skill'leri](#-işe-özel-ai-skillleri) (13)
 - [🧠 AI modelleri & local AI](#-ai-modelleri--local-ai) (20)
-- [💸 Açık kaynak alternatifler & self-hosted uygulamalar](#-açık-kaynak-alternatifler--self-hosted-uygulamalar) (24)
+- [💸 Açık kaynak alternatifler & self-hosted uygulamalar](#-açık-kaynak-alternatifler--self-hosted-uygulamalar) (25)
 - [🎬 Video, ses & tasarım araçları](#-video-ses--tasarım-araçları) (17)
 - [🎨 UI bileşenleri & web animasyonu](#-ui-bileşenleri--web-animasyonu) (14)
 - [📊 Grafik, 3D & oyun](#-grafik-3d--oyun) (14)
@@ -130,6 +130,7 @@ _Notion, Jira, Google Photos, DocuSign... yerine ücretsiz ve kendi sunucunda ç
 
 | # | Repo | Kısaca ne işe yarıyor? | GitHub | Short | İnceleme |
 |---|---|---|---|---|---|
+| 159 | `saadkamal/opensky` | Bilgisayarını konuşarak yönet: OpenAI Skydive'ın ücretsiz ve açık kaynak alternatifi; sesle ya da yazıyla uygulama açar, tıklar, yazar, ekrandakini okuyup cevaplar, göndermeden, satın almadan ve silmeden önce sorar, ChatGPT hesabıyla, API key'le ya da tamamen yerel çalışır, Türkçe komut, Mac, Windows ve Linux, MIT lisanslı | [Repo](https://github.com/saadkamal/opensky) |  |  |
 | 155 | `localsend/localsend` | Telefondan bilgisayara internetsiz dosya at: açık kaynak AirDrop alternatifi; Android, iOS, macOS, Windows ve Linux, aynı Wi-Fi ağında internetsiz aktarım, hesap yok, reklam ve takip yok, uçtan uca şifreli, her dosya türü, Apache 2.0 lisanslı | [Repo](https://github.com/localsend/localsend) | [İzle](https://www.youtube.com/shorts/VkJSG2ZkPzk) |  |
 | 153 | `n8n-io/nod` | ChatGPT Dots ve Grok Bot'a ücretsiz alternatif: n8n ekibinin açık kaynak kişisel asistanı; kendi bilgisayarı ve tarayıcısı var, Gmail, takvim, Slack ve Notion'u okur, görüşme öncesi not hazırlar, faturaları takip eder, sen onaylamadan hiçbir şey göndermez, şifreleri yapay zekâ görmez, istediğin modelle çalışır, Telegram ve WhatsApp'tan yazılır, Mac uygulaması, Apache 2.0 lisanslı | [Repo](https://github.com/n8n-io/nod) | [İzle](https://www.youtube.com/shorts/SRDelcYmSjo) |  |
 | 146 | `FrigadeHQ/yogurt` | Toplantı notlarını AI'a yazdır, kayıtların buluta gitmesin: Granola'nın ücretsiz ve açık kaynak alternatifi; toplantıya bot eklemeden mikrofon ve bilgisayar sesini kaydediyor, konuşurken canlı yazıya döküyor, toplantı özeti çıkarıyor, 99 dil, AI tamamen bilgisayarında çalışıyor (whisper.cpp, llama.cpp), hesap yok, yerel MCP sunucusu, Mac, Windows ve Linux, MIT lisanslı | [Repo](https://github.com/FrigadeHQ/yogurt) | [İzle](https://www.youtube.com/shorts/hlGnCDKjJ3w) |  |
@@ -286,7 +287,7 @@ _Terminal, Linux, programlama dili ve donanım_
 ## Tüm liste (numaraya göre)
 
 <details>
-<summary>157 reponun tamamını numara sırasıyla göster</summary>
+<summary>158 reponun tamamını numara sırasıyla göster</summary>
 
 | # | Repo | Kısaca ne işe yarıyor? | GitHub | Short | İnceleme |
 |---|---|---|---|---|---|
@@ -447,5 +448,6 @@ _Terminal, Linux, programlama dili ve donanım_
 | 156 | `VoltAgent/awesome-design-md` | AI'la yaptığın siteler artık profesyonel görünsün: 130+ ünlü markanın (Apple, Stripe, Notion, Airbnb...) tasarım dilini anlatan hazır DESIGN.md dosyaları; renk, yazı tipi, buton, boşluk kuralları ve yapılmaması gerekenler, dosyayı projeye kopyala ve AI ajanına kullanmasını söyle, her AI kodlama ajanı ve Google Stitch ile çalışır, MIT lisanslı | [Repo](https://github.com/VoltAgent/awesome-design-md) | [İzle](https://www.youtube.com/shorts/Pm1wpA8SmnU) |  |
 | 157 | `arjun988/blender-skills` | Blender'ı öğrenmeden 3D model yap: Claude Code, Cursor, Codex ve Kiro için 95 uzman Blender skill'i; yazıyla modeli Blender'da kendisi kuruyor (BlenderMCP), fotoğraftan referansla model eşleştirme, Unity, Unreal ve Godot'ya dışa aktarma, MIT lisanslı | [Repo](https://github.com/arjun988/blender-skills) | [İzle](https://www.youtube.com/shorts/-poSfIBGtLY) |  |
 | 158 | `ACE-Music/ACE-Music-V1-Flash` | Kendi bilgisayarında yazıdan 10 dakikaya kadar sözlü ya da enstrümantal müzik üret, Türkçe dahil 30 dilde şarkı yap ve beğenmediğin yerden sonrasını yeniden üret | [Repo](https://github.com/ACE-Music/ACE-Music-V1-Flash) |  |  |
+| 159 | `saadkamal/opensky` | Bilgisayarını konuşarak yönet: OpenAI Skydive'ın ücretsiz ve açık kaynak alternatifi; sesle ya da yazıyla uygulama açar, tıklar, yazar, ekrandakini okuyup cevaplar, göndermeden, satın almadan ve silmeden önce sorar, ChatGPT hesabıyla, API key'le ya da tamamen yerel çalışır, Türkçe komut, Mac, Windows ve Linux, MIT lisanslı | [Repo](https://github.com/saadkamal/opensky) |  |  |
 
 </details>
