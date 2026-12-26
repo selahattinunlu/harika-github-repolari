@@ -29,12 +29,12 @@ YouTube Shorts oynatma listesi: <https://www.youtube.com/playlist?list=PL0ncE8cD
 - [🧰 İşe özel AI skill'leri](#-işe-özel-ai-skillleri) (13)
 - [🧠 AI modelleri & local AI](#-ai-modelleri--local-ai) (20)
 - [💸 Açık kaynak alternatifler & self-hosted uygulamalar](#-açık-kaynak-alternatifler--self-hosted-uygulamalar) (25)
-- [🎬 Video, ses & tasarım araçları](#-video-ses--tasarım-araçları) (17)
+- [🎬 Video, ses & tasarım araçları](#-video-ses--tasarım-araçları) (18)
 - [🎨 UI bileşenleri & web animasyonu](#-ui-bileşenleri--web-animasyonu) (14)
 - [📊 Grafik, 3D & oyun](#-grafik-3d--oyun) (14)
 - [🛠️ Backend, DevOps, test & izleme](#-backend-devops-test--izleme) (16)
 - [📚 Öğrenme & kaynak listeleri](#-öğrenme--kaynak-listeleri) (7)
-- [🧩 Diğer](#-diğer) (4)
+- [🧩 Diğer](#-diğer) (5)
 
 ## 🤖 Claude Code, AI ajanları & skill'ler
 
@@ -164,6 +164,7 @@ _Video editörleri, kodla ve skill'le video üretimi, müzik, sunum ve tasarım_
 
 | # | Repo | Kısaca ne işe yarıyor? | GitHub | Short | İnceleme |
 |---|---|---|---|---|---|
+| 160 | `JuneYaooo/rea-video` | Beğendiğin videonun nasıl yapıldığını sahne sahne öğren: her sahne gerçek çekim mi, AI mı, kod mu ayırır; kamera açısı, ışık ve renk analizi, AI sahneleri için tahmini prompt, kesim, altyazı ve müzik zamanları, benzerini yapmak için adım adım plan, Claude Code, Codex ve Antigravity ile çalışır, Apache 2.0 lisanslı | [Repo](https://github.com/JuneYaooo/rea-video) |  |  |
 | 154 | `mromidev/claude-animated-shorts` | Video aracına kredi harcamadan animasyonlu short yap: ücretsiz Claude skill'i; 3D dünyada 2D karakterli 55-70 sn dikey hikâye short'ları, 20 short'tan çıkarılmış senaryo ve stil formülü, Claude senaryoyu yazıp sahneleri ve kamerayı kuruyor, müzik ve ses efektleri kodla üretiliyor, ajanlar kareleri referansla karşılaştırıyor, three.js + Remotion ile kendi bilgisayarında render, varsayılan İngilizce, MIT lisanslı | [Repo](https://github.com/mromidev/claude-animated-shorts) | [İzle](https://www.youtube.com/shorts/r3kmp40t7Vk) |  |
 | 151 | `zhouxiaoka/autoclip` | Saatlerce kurguyla uğraşmadan videolarını short'a çevir: açık kaynak AI klip aracı; link ya da video ver, platformu seç, en iyi anları kendisi seçiyor, konuşanı takip edip dikey kırpıyor, altyazı, kapak, başlık ve açıklama hazırlıyor, TikTok, Shorts, Reels, YouTube çıktısı, kurgu ve render bilgisayarında, Ollama + Whisper ile offline, Mac ve Windows uygulaması, MIT lisanslı | [Repo](https://github.com/zhouxiaoka/autoclip) | [İzle](https://www.youtube.com/shorts/dZ9c3WLaezQ) |  |
 | 143 | `0xs4n4tg/papercut-explainer` | Kodlama ajanın artık kağıt kolaj video yapıyor: Claude Code, Codex, Gemini CLI ve Cursor için dikey kağıt kolaj explainer reel üreten 9 skill ve Remotion kütüphanesi; 24 kağıt dekor, 17 kamera hareketi, 10 geçiş, 79 ses efekti ve 8 müzik, yerel Qwen3-TTS seslendirme, MIT lisanslı | [Repo](https://github.com/0xs4n4tg/papercut-explainer) | [İzle](https://www.youtube.com/shorts/DQOyxQi76uQ) |  |
@@ -277,6 +278,7 @@ _Terminal, Linux, programlama dili ve donanım_
 
 | # | Repo | Kısaca ne işe yarıyor? | GitHub | Short | İnceleme |
 |---|---|---|---|---|---|
+| 161 | `ersinkoc/phonebox` | Çekmecedeki eski Android telefonunu bilgisayarın için masa paneline çevir: işlemci, ekran kartı ve RAM takibi, Claude Code ve Codex limit sayacı, müzik, ses ve kısayol tuşları, 160+ widget ve hazır şablonlar, USB ya da Wi-Fi ile bağlanır, root ve hesap istemez, Android 5 ve üstü, Windows, Mac ve Linux, MIT lisanslı | [Repo](https://github.com/ersinkoc/phonebox) |  |  |
 | 99 | `dji-sdk/RoboMaster-SDK` | DJI RoboMaster EP ve Tello Talent drone'u Python ile programlamanı sağlayan resmi SDK | [Repo](https://github.com/dji-sdk/RoboMaster-SDK) | [İzle](https://www.youtube.com/shorts/NoIXo33X8ps) |  |
 | 82 | `basecamp/omarchy` | Arch Linux tabanlı, kurulum ve konfigürasyonla uğraştırmadan Hyprland, Neovim, Docker ve diğer geliştirici araçlarıyla hazır gelen modern bir Linux dağıtımı | [Repo](https://github.com/basecamp/omarchy) | [İzle](https://www.youtube.com/shorts/r5o6XIrYaPQ) |  |
 | 65 | `selahattinunlu/yt-music-cli` | Terminalden YouTube Music dinlemeyi sağlayan bir CLI aracı | [Repo](https://github.com/selahattinunlu/yt-music-cli) | [İzle](https://www.youtube.com/shorts/FdFVip8ScyU) |  |
@@ -287,7 +289,7 @@ _Terminal, Linux, programlama dili ve donanım_
 ## Tüm liste (numaraya göre)
 
 <details>
-<summary>158 reponun tamamını numara sırasıyla göster</summary>
+<summary>160 reponun tamamını numara sırasıyla göster</summary>
 
 | # | Repo | Kısaca ne işe yarıyor? | GitHub | Short | İnceleme |
 |---|---|---|---|---|---|
@@ -449,5 +451,7 @@ _Terminal, Linux, programlama dili ve donanım_
 | 157 | `arjun988/blender-skills` | Blender'ı öğrenmeden 3D model yap: Claude Code, Cursor, Codex ve Kiro için 95 uzman Blender skill'i; yazıyla modeli Blender'da kendisi kuruyor (BlenderMCP), fotoğraftan referansla model eşleştirme, Unity, Unreal ve Godot'ya dışa aktarma, MIT lisanslı | [Repo](https://github.com/arjun988/blender-skills) | [İzle](https://www.youtube.com/shorts/-poSfIBGtLY) |  |
 | 158 | `ACE-Music/ACE-Music-V1-Flash` | Kendi bilgisayarında yazıdan 10 dakikaya kadar sözlü ya da enstrümantal müzik üret, Türkçe dahil 30 dilde şarkı yap ve beğenmediğin yerden sonrasını yeniden üret | [Repo](https://github.com/ACE-Music/ACE-Music-V1-Flash) | [İzle](https://www.youtube.com/shorts/0pyxf8wby24) |  |
 | 159 | `saadkamal/opensky` | Bilgisayarını konuşarak yönet: OpenAI Skydive'ın ücretsiz ve açık kaynak alternatifi; sesle ya da yazıyla uygulama açar, tıklar, yazar, ekrandakini okuyup cevaplar, göndermeden, satın almadan ve silmeden önce sorar, ChatGPT hesabıyla, API key'le ya da tamamen yerel çalışır, Türkçe komut, Mac, Windows ve Linux, MIT lisanslı | [Repo](https://github.com/saadkamal/opensky) |  |  |
+| 160 | `JuneYaooo/rea-video` | Beğendiğin videonun nasıl yapıldığını sahne sahne öğren: her sahne gerçek çekim mi, AI mı, kod mu ayırır; kamera açısı, ışık ve renk analizi, AI sahneleri için tahmini prompt, kesim, altyazı ve müzik zamanları, benzerini yapmak için adım adım plan, Claude Code, Codex ve Antigravity ile çalışır, Apache 2.0 lisanslı | [Repo](https://github.com/JuneYaooo/rea-video) |  |  |
+| 161 | `ersinkoc/phonebox` | Çekmecedeki eski Android telefonunu bilgisayarın için masa paneline çevir: işlemci, ekran kartı ve RAM takibi, Claude Code ve Codex limit sayacı, müzik, ses ve kısayol tuşları, 160+ widget ve hazır şablonlar, USB ya da Wi-Fi ile bağlanır, root ve hesap istemez, Android 5 ve üstü, Windows, Mac ve Linux, MIT lisanslı | [Repo](https://github.com/ersinkoc/phonebox) |  |  |
 
 </details>
